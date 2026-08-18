@@ -1,0 +1,249 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #101a2b;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    color: #dbeafe;
+}
+
+/* Main Card */
+.container {
+    background: #101a2b;
+
+    width: 100%;
+    max-width: 600px;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        12px 12px 24px #080d16,
+        -12px -12px 24px #182840;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+
+    font-size: 32px;
+
+    color: #60a5fa;
+
+    margin-bottom: 12px;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+
+    color: #8ba5c1;
+
+    margin-bottom: 30px;
+
+    font-size: 16px;
+}
+
+/* Search Form */
+form {
+    display: flex;
+    gap: 15px;
+}
+
+/* Input */
+input {
+    flex: 1;
+
+    padding: 15px 18px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 12px;
+
+    background: #101a2b;
+
+    color: #dbeafe;
+
+    font-size: 16px;
+
+    box-shadow:
+        inset 5px 5px 10px #080d16,
+        inset -5px -5px 10px #182840;
+}
+
+input::placeholder {
+    color: #627995;
+}
+
+input:focus {
+    box-shadow:
+        inset 4px 4px 8px #080d16,
+        inset -4px -4px 8px #1c304a;
+}
+
+/* Search Button */
+button {
+    padding: 15px 24px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 12px;
+
+    background: #101a2b;
+
+    color: #60a5fa;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        6px 6px 12px #080d16,
+        -6px -6px 12px #182840;
+
+    transition: 0.2s;
+}
+
+button:hover {
+    color: #93c5fd;
+
+    box-shadow:
+        4px 4px 8px #080d16,
+        -4px -4px 8px #182840;
+}
+
+button:active {
+    box-shadow:
+        inset 4px 4px 8px #080d16,
+        inset -4px -4px 8px #182840;
+}
+
+/* Meaning Cards */
+.meaning {
+    margin-top: 25px;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    background: #101a2b;
+
+    box-shadow:
+        6px 6px 12px #080d16,
+        -6px -6px 12px #182840;
+}
+
+.meaning strong {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    padding: 7px 14px;
+
+    border-radius: 20px;
+
+    background: #101a2b;
+
+    color: #60a5fa;
+
+    box-shadow:
+        3px 3px 6px #080d16,
+        -3px -3px 6px #182840;
+}
+
+.meaning ul {
+    padding-left: 20px;
+}
+
+.meaning li {
+    margin-bottom: 12px;
+
+    line-height: 1.6;
+
+    color: #b4c7dc;
+}
+
+/* Example */
+.example {
+    margin-top: 6px;
+
+    color: #7189a5;
+
+    font-style: italic;
+}
+
+/* Try Again / Back Button */
+.try-again {
+    display: block;
+
+    width: fit-content;
+
+    margin: 25px auto 0;
+
+    padding: 13px 24px;
+
+    background: #101a2b;
+
+    color: #60a5fa;
+
+    text-decoration: none;
+
+    text-align: center;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    box-shadow:
+        6px 6px 12px #080d16,
+        -6px -6px 12px #182840;
+
+    transition: 0.2s;
+}
+
+.try-again:hover {
+    color: #93c5fd;
+
+    box-shadow:
+        4px 4px 8px #080d16,
+        -4px -4px 8px #182840;
+}
+
+.try-again:active {
+    box-shadow:
+        inset 4px 4px 8px #080d16,
+        inset -4px -4px 8px #182840;
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+
+    .container {
+        padding: 25px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
