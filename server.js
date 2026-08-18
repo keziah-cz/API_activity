@@ -3,7 +3,7 @@ const fs = require("fs");
 const https = require("https");
 const path = require("path");
 
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 const API_URL = "https://api.dictionaryapi.dev/api/v2/entries/en/";
 
 const server = http.createServer((req, res) => {
@@ -262,5 +262,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-    console.log(`Server running at http://localhost:3000`);
+    console.log(`Server running on port ${PORT}`);
 });
